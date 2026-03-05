@@ -1,0 +1,8 @@
+{
+    "title": "login",
+    "placeholder": {
+        "username": "Username",
+        "password": "Password"
+    },
+    "forgot": "forgot password"
+}
